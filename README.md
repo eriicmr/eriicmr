@@ -15,7 +15,7 @@ I bridge **commercial marketing performance** and **business intelligence**, tur
 
 | Project | Stack | Business Impact & Scope |
 |---|---|---|
-| **[Specialty Café Operations & Unit-Economics BI System](https://github.com/eriicmr/cafe-unit-economics-bi)** | `SQL` `Python` `Excel` `Power BI DAX` | Normalized a 10-sheet hospitality P&L & 3-tier recipe BOM model (`108` ingredients → `20` prep bases → `115` SKUs) into an 8-table Star Schema across 2,277 simulated POS orders (R$ 117.9K net sales). Surfaced **+R$ 13.5K+ annualized profit upside** via partitioned Menu Engineering, MDR fee optimization, AR aging, and operating-hour analysis. |
+| **[Specialty Café Operations & Unit-Economics BI System](https://github.com/eriicmr/cafe-unit-economics-bi)** ([Live Dashboard →](https://eriicmr.github.io/cafe-unit-economics-bi/)) | `SQL` `Python` `Excel` `Power BI DAX` | Normalized a 10-sheet hospitality P&L & 3-tier recipe BOM model (`108` ingredients → `20` prep bases → `115` SKUs) into an 8-table Star Schema across 2,277 simulated POS orders (R$ 117.9K net sales). Surfaced **+R$ 13.5K+ annualized profit upside** via partitioned Menu Engineering, MDR fee optimization, AR aging, and operating-hour analysis. |
 
 ---
 
