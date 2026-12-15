@@ -1,139 +1,44 @@
-# 👋 Hi, I'm Eric Moraes  
+# Hi, I'm Eric Moraes
 
-🎯 **Data & Marketing Analytics Professional** with a Master’s in Digital Marketing & Analytics and hands-on experience turning raw data into actionable business insights. I’m passionate about bridging the gap between **marketing performance and data science**, using analytics to drive smarter decisions and measurable results.  
+**Marketing Data Analyst | BI Analyst | SQL • Power BI (DAX) • Python • Excel (VBA) • Paid Media Analytics**
 
+I bridge **commercial marketing performance** and **business intelligence**, turning fragmented operational spreadsheets and messy business questions into automated reporting, reconciled datasets, and executive-ready KPIs.
 
-- 🎯 I specialise in bridging **marketing performance and data analysis** — helping teams optimise campaigns and understand user behaviour.  
-- 🌍 Currently based in Dublin, with international work experience and strong adaptability across industries.  
-- 📚 Always learning — currently expanding my skills in **SQL, Python, and data modelling** through a Data Analysis Boot Camp.  
-- 🤝 I thrive in collaborative environments and enjoy making data accessible to both technical and non-technical stakeholders.  
-- 🚀 My goal is to keep growing as an analyst while contributing to projects where data drives meaningful business impact.  
+- **Commercial & Corporate Track Record:** 3+ years of agency paid-media & conversion analytics in Brazil paired with nearly 4 years of corporate operations leadership and BI reporting in Ireland (Vodafone Ireland field operations at Actavo).
+- **Education:** MSc in Digital Marketing & Analytics (Dublin Business School, Ireland) | Data Analysis Specialization (TripleTen).
+- **Languages:** Portuguese (Native) • English (C1/C2) • Spanish (Professional) • Romanian (B1).
+- **Location & Mobility:** Based in Brazil — open to US/EU remote roles, hybrid/remote opportunities in Brazil, and relocation to Portugal, Spain, or Ireland.
 
+---
 
+## Featured Analytics Case Studies
 
+| Project | Stack | Business Impact & Scope |
+|---|---|---|
+| **[Specialty Café Operations & Unit-Economics BI System](https://github.com/eriicmr/cafe-unit-economics-bi)** | `SQL` `Python` `Excel` `Power BI DAX` | Normalized a 10-sheet hospitality P&L & 3-tier recipe BOM model (`108` ingredients → `20` prep bases → `115` SKUs) into an 8-table Star Schema across 2,277 simulated POS orders (R$ 117.9K net sales). Surfaced **+R$ 13.5K+ annualized profit upside** via partitioned Menu Engineering, MDR fee optimization, AR aging, and operating-hour analysis. |
 
-## 🛠️ Tech & Tools
+---
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SQL"
-    title="SQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" 
-/>
-<img 
-    align="left" 
-    alt="Jupyter"
-    title="Jupyter" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" 
-/>
-<img 
-    align="left" 
-    alt="PowerBI" 
-    title="PowerBI"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" 
-/>
-<img 
-    align="left" 
-    alt="Excel" 
-    title="Excel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg/64px-Microsoft_Office_Excel_%282019%E2%80%932025%29.svg.png?20190925171014"
-/>
-<img 
-    align="left" 
-    alt="R" 
-    title="R"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://upload.wikimedia.org/wikipedia/commons/1/1b/R_logo.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tableau" 
-    title="Tableau"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.brandfetch.io/id9sYMA_Im/theme/dark/symbol.svg?c=1bxid64Mup7aczewSAYMX&t=1668082242510" 
-/>
-<img 
-    align="left" 
-    alt="Google Analytics" 
-    title="Google Analytics"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.brandfetch.io/idYpJMnlBx/w/192/h/192/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1752238696781" 
-/>
-<img 
-    align="left" 
-    alt="Google Ads" 
-    title="Google Ads"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Ads_logo.svg" 
-/>
-<img 
-    align="left" 
-    alt="Google Tag Manager" 
-    title="Google Tag Manager"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://img.icons8.com/?size=100&id=YuG5WvSJbGoq&format=png&color=000000"
-/>
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<br clear='left'/>
+## Core Tech & Analytics Stack
 
+**Data & BI:**
+![SQL](https://img.shields.io/badge/SQL-1B365D?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI%20(DAX)-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel%20(VBA%20%7C%20Power%20Query)-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
+**Marketing, Measurement & CRM:**
+![GA4](https://img.shields.io/badge/Google%20Analytics%204-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![GTM](https://img.shields.io/badge/Google%20Tag%20Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
-## 📫 Let’s Connect  
-- [LinkedIn](https://linkedin.com/in/eric--moraes)  
-- 📧 ericmoraes66@gmail.com  
+---
 
-💡 Always open to collaborating on analytics, marketing data, or dashboard projects!  
+## Let's Connect
 
-
-<p align="left">
-    <a href="https://github.com/eriicmr?tab=repositories&sort=stargazers">
-        <img 
-            alt="Stars" 
-            title="Total Stars GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/eriicmr?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
-        />
-    </a>
-    <a href="https://github.com/eriicmr?tab=followers">
-        <img 
-            alt="Followers" 
-            title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/eriicmr?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=followers&logoColor=white"
-        />
-    </a>
-</p>
+- **LinkedIn:** [linkedin.com/in/eric--moraes](https://www.linkedin.com/in/eric--moraes/)
+- **Email:** ericmoraes66@gmail.com
